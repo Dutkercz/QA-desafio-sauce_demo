@@ -1,0 +1,10 @@
+{
+  "usernames": {
+    "locked":"locked_out_user",
+    "standard": "standard_user"
+  },
+  "passwords": {
+    "default": "secret_sauce",
+    "wrong":"wrong_password"
+  }
+}
